@@ -5,4 +5,4 @@ compatibility_date = "2026-11-27"
 [[d1_databases]]
 binding = "DB"
 database_name = "costa-kudus-quickpay"
-database_id = "REPLACE_WITH_CLOUDFLARE_D1_DATABASE_ID"
+database_id = "4ddf62e0-9bad-4512-874d-f7eb3ec8f811"
